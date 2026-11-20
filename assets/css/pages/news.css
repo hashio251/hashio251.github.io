@@ -12,8 +12,13 @@ html {
 /* news page */
 /* news page */
 
-h3, time {
+h3,
+time {
   font-family: var(--fontfam-ja);
+}
+
+time {
+  margin-left: .5em;
 }
 
 .news-sec {
@@ -32,15 +37,17 @@ li.news-li {
 
 .news-category {
   color: var(--col-p);
-  padding: .1em;
+    padding: .5em .1em .1em .1em;
   border-radius: 5rem;
   border: 1px solid var(--col-p);
-  width: 18%;
+  font-size: small;
+  width: 27%;
   text-align: center;
   opacity: .5;
 }
 
-h3.h5fs {
+h3.h6fs {
+  margin-top: .5em;
   font-size: var(--fontsiz-h6);
 }
 
@@ -59,13 +66,25 @@ h3.h5fs {
 }
 
 
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 757px) {
   html {
     max-width: 400px;
     margin: 0 auto;
   }
+
   .news-category {
-  padding: .1em;
-  width: 30%;
-}
+    padding: .5em .1em .1em .1em;
+    width: 33%;
+    font-size: .8em;
+  }
+
+  time {
+    margin-left: .4em;
+  }
+
+  span.genre-block {
+    display: block;
+    margin-top: .4em;
+    margin-left: .4em;
+  }
 }
