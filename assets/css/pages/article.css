@@ -16,3 +16,13 @@ html {
 .article-sub-tit {
   font-size: var(--fontsiz-h4);
 }
+
+div.article-inner h2 {
+  font-size: var(--fontsiz-h5);
+  margin-bottom: 2em;
+}
+
+div.article-img {
+  margin: 0 auto;
+  max-width: 500px;
+}
