@@ -8,7 +8,11 @@
 /* news-article page */
 /* news-article page */
 /* news-article page */
+html {
+  max-width: 1000px;
+  margin: 0 auto;
+}
 
-h1.main-tit {
-  background-image: url('../../images/');
+.article-sub-tit {
+  font-size: var(--fontsiz-h4);
 }
