@@ -132,7 +132,7 @@
 /* commom root settings */
 /* commom root settings */
 :root {
-  --fontfam-en: Zeyada;
+  --fontfam-en: "Zen Kurenaido", sans-serif;
   --fontfam-ja: serif;
   --fontsiz-h1: 5rem;
   --fontsiz-h2: 3rem;
