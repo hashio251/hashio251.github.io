@@ -34,17 +34,17 @@ img {
 }
 
 h1 {
-  display: block;
-  text-align: center;
-  width: 23rem;
-  margin: 5rem auto;
-  border-bottom: 1px solid var(--col-h1-border);
-  line-height: 50%;
-  font-size: var(--fontsiz-h1);
-  font-family: Zeyada;
-  color: var(--col-h1);
-  transform: skewX(-0.05turn);
-  flex-shrink: 0;
+    display: block;
+    text-align: center;
+    width: 8em;
+    margin: 5rem auto;
+    margin-bottom: 1.5em;
+    border-bottom: 1px solid var(--col-h1-border);
+    font-size: var(--fontsiz-h1);
+    font-family: Zeyada;
+    color: var(--col-h1);
+    transform: skewX(-0.05turn);
+    flex-shrink: 0;
 }
 
 h2, .h2fs {
