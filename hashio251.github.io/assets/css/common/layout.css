@@ -1,0 +1,110 @@
+/* layout setting */
+/* layout setting */
+/* layout setting */
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: Zeyada;
+  overflow-x: hidden;
+}
+
+p, time {
+  color: var(--col-p);
+}
+
+li,
+dt,
+dd {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1em;
+}
+
+dt {
+  color: var(--col-h2);
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+h1 {
+    display: block;
+    text-align: center;
+    width: 8em;
+    margin: 5rem auto;
+    margin-bottom: 1.5em;
+    border-bottom: 1px solid var(--col-h1-border);
+    font-size: var(--fontsiz-h1);
+    font-family: Zeyada;
+    color: var(--col-h1);
+    transform: skewX(-0.05turn);
+    flex-shrink: 0;
+}
+
+h2, .h2fs {
+  text-align: center;
+  font-size: var(--fontsiz-h2);
+  color: var(--col-h2);
+}
+
+h3, .h3fs {
+  font-size: var(--fontsiz-h3);
+  color: var(--col-h3);
+}
+
+h4, .h4fs {
+  font-size: var(--fontsiz-h4);
+  color: var(--col-h4);
+}
+
+h5, .h5fs {
+  font-size: var(--fontsiz-h5);
+  color: var(--col-h5);
+}
+
+footer {
+  margin: 6rem 0 2rem 0;
+  text-align: center;
+  color: var(--col-h1);
+}
+
+
+/* aタグはナビゲーションで使用しているため、ナビゲーション以外のaタグ設定はここに記述する */
+a.link-to-project {
+  color: var(--col-link-text);
+}
+
+
+/* responsive */
+/* responsive */
+/* responsive */
+
+@media(max-width: 575px) {
+  h1 {
+    margin: 4rem auto;
+    width: 12rem;
+    font-size: var(--fontsiz-h2);
+  }
+
+  h2 {
+    font-size: var(--fontsiz-h4);
+  }
+
+  h3 {
+    font-size: var(--fontsiz-h5);
+  }
+
+  h4 {
+    font-size: var(--fontsiz-defa);
+  }
+  
+  h5 {
+    font-size: var(--fontsiz-small);
+  }
+}

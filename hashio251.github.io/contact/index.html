@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my portfolio | Contact page</title>
+  <!-- slick -->
+  <link rel="stylesheet" href="../assets/slick-1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="../assets/slick-1.8.1/slick/slick-theme.css">
+  <!-- mycss -->
+  <link rel="stylesheet" href="../assets/css/pages/contact.css">
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Zen+Kurenaido&display=swap" rel="stylesheet">
+  <!-- icon setting -->
+  <link rel="icon" href="../assets/images/favicon.svg1" type="image/svg+xml">
+  <link rel="icon" href="../assets/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <!-- 使用SVGを再作成、または、使用SVGを決めてから元のSVGから書き出し複製を行い、再度設定
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon.ico.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/images/favicon.ico.svg"> -->
+</head>
+
+
+<body>
+  <!-- nav -->
+  <header>
+    <nav>
+      <div class="outer-menu">
+        <input class="checkbox-toggle" type="checkbox" aria-label="メニューを開閉" />
+        <div class="hamburger">
+          <div></div>
+        </div>
+        <div class="menu">
+          <div>
+            <div>
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about/index.html">About</a></li>
+                <li><a href="../news/index.html">News</a></li>
+                <li class="has-submenu">
+                  <a href="../frontend/index.html">Frontend</a>
+                  <ul class="submenu">
+                    <li><a href="../frontend/website/index.html">Website</a></li>
+                    <li><a href="../frontend/collection/index.html">Collection</a></li>
+                    <li><a href="../frontend/javascript/index.html">JavaScript</a></li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <a href="../backend/index.html">Backend</a>
+                  <ul class="submenu">
+                    <li><a href="../backend/python/index.html">Python</a></li>
+                    <li><a href="../backend/java/index.html">Java</a></li>
+                    <li><a href="../backend/php/index.html">PHP</a></li>
+                  </ul>
+                </li>
+                <li><a href="./index.html">Contact</a></li>
+              </ul>
+              <!-- Theme Switcher -->
+              <ul>
+                <li class="theme-switcher">
+                <span class="theme-label">Theme</span>
+                <div class="theme-buttons">
+                  <button type="button" data-theme-value="green" aria-label="Greenテーマ">Green</button>
+                  <button type="button" data-theme-value="white" aria-label="Whiteテーマ">White</button>
+                  <button type="button" data-theme-value="black" aria-label="Blackテーマ">Black</button>
+                </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact</h1>
+
+    <div class="sns-sec">
+
+      <div class="myprofile">
+        <h3>sns account</h3>
+        <img src="../assets/images/contact/icon.jpeg" alt="画像の説明" class="icon-img">
+        <div class="me-info">
+          <a href="https://www.instagram.com/08______gs/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <p class="myname">YUKA HASHIO</p>
+            <img src="../assets/images/contact/Instagram.png" alt="Instagram">
+          </a>
+        </div>
+
+        <div class="img-story">
+          <div class="track">
+            <img src="../assets/images/contact/contact1.jpeg" alt="ラーメンの画像" class="ra-men-img">
+            <img src="../assets/images/contact/contact2.jpeg" alt="ラーメンの画像" class="ra-men-img">
+            <img src="../assets/images/contact/contact3.jpeg" alt="ラーメンの画像" class="ra-men-img">
+            <img src="../assets/images/contact/contact4.jpeg" alt="ラーメンの画像" class="ra-men-img">
+            <img src="../assets/images/contact/contact5.jpeg" alt="ラーメンの画像" class="ra-men-img">
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-sec">
+        <form action="https://formsubmit.co/hashio.work@gmail.com" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://hashio251.github.io/contact/thanks.html">
+          <h2>Send a Message</h2>
+          <div class="sns-cnt fade-up">
+            <label for="name">name</label>
+            <input type="text" id="name" name="name" placeholder="Hanako Yamada" required autocomplete="name">
+          </div>
+          <div class="sns-cnt fade-up">
+            <label for="email">email</label>
+            <input type="email" id="email" name="_replyto" placeholder="yamadahanako@mail.jp" required
+              autocomplete="email">
+            <input type="hidden" name="_subject" value="サイトからの問い合わせ">
+          </div>
+          <div class="sns-cnt fade-up">
+            <label for="phone">phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="080-1234-5678" required autocomplete="tel"
+              inputmode="numeric" pattern="0(70|80|90)-?\d{4}-?\d{4}" title="070/080/090-1234-5678 の形式で入力してください">
+          </div>
+          <div class="sns-cnt fade-up">
+            <label for="message">message</label>
+            <textarea id="message" name="message" rows="5" maxlength="1000" placeholder="Please feel free to contact me"
+              aria-describedby="message-help" required></textarea>
+              <p class="txt-num">1000文字以内で入力してください。</p>
+              <p class="txt-count">残り<span id="count-span">1000</span>文字</p>
+          </div>
+          <label><input id="send-checkbox" type="checkbox" required>利用規約に同意する</label>
+          <button id="send-btn" type="submit" class="btn-sbm" value="送信する" disabled>送信</button>
+        </form>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>©2025 Hashio | Kadokawa Dwango School of Computing</p>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/pages/contact/contact.js" defer></script>
+</body>
+
+</html>
