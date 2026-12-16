@@ -21,6 +21,7 @@ dt,
 dd {
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   font-size: 1em;
+  color: var(--col-li);
 }
 
 dt {
@@ -77,7 +78,7 @@ footer {
 
 /* aタグはナビゲーションで使用しているため、ナビゲーション以外のaタグ設定はここに記述する */
 a.link-to-project {
-  color: var(--col-link-text);
+  color: var(--col-link-hover);
 }
 
 

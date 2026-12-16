@@ -21,11 +21,21 @@ h3 {
 .myprofile {
   width: 100%;
   padding: 2rem;
-  background-image: url(../../images/contact/icon.jpeg);
+  background-image:
+    linear-gradient(
+      var(--col-image-overlay),
+      var(--col-image-overlay)
+    ),
+    url("../../images/contact/icon.jpeg");
+  opacity: 1;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  opacity: 0.8;
+}
+
+.myprofile h3,
+.myprofile .myname {
+  color: var(--col-on-image);
 }
 
 .icon-img {
@@ -111,10 +121,17 @@ textarea {
   height: auto;
   padding: 0.5rem;
   resize: vertical;
-  background-color: var(--col-nav-bg);
+  background-color: var(--col-form-bg);
   border: 2px solid var(--col-form-border);
+  color: var(--col-form-text);
   border-radius: 2px;
   box-sizing: border-box;
+}
+
+.contact-sec input::placeholder,
+.contact-sec textarea::placeholder {
+  color: var(--col-li);
+  opacity: 1;
 }
 
 .contact-sec input:focus,
@@ -135,8 +152,26 @@ label {
   }
 }
 
+#send-btn {
+  width: min(20vw, 6rem);
+  height: auto;
+  margin-top: 2rem;
+  padding: .3rem;
+  background-color: var(--col-btn-bg);
+  border: 2px solid var(--col-btn-border);
+  border-radius: 3px;
+  color: var(--col-btn-text);
+  cursor: pointer;
+}
+
+#send-btn:not(:disabled):hover {
+  background-color: var(--col-btn-hover);
+}
+
 #send-btn:disabled {
-  background: var(--col-grayout);
+  background-color: var(--col-grayout);
+  color: var(--col-grayout-text);
+  cursor: not-allowed;
 }
 
 button {
@@ -162,6 +197,19 @@ button:hover {
 /* thanks page */
 #thanks {
   background: radial-gradient(circle, rgba(181, 210, 135, 1) 0%, rgba(66, 110, 69, 1) 100%);
+}
+
+#thanks {
+  background: radial-gradient(
+    circle,
+    var(--col-thanks-bg-start) 0%,
+    var(--col-thanks-bg-end) 100%
+  );
+}
+
+.cir-menu > div {
+  color: var(--col-tag-text);
+  opacity: 1;
 }
 
 #thanks-main,

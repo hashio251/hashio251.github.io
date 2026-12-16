@@ -11,7 +11,7 @@
   background-color: var(--col-nav-hamburger-about);
 }
 .outer-menu-about .hamburger>div {
-  background: var(--col-li);
+  background: var(--col-nav-hamburger-about-line);
 }
 
 #about-page h1 {
@@ -106,7 +106,7 @@
   grid-template-columns: 1fr 1.5fr;
   gap: 1rem 1rem;
   font-size: 1.3rem;
-  color: var(--col-shadow);
+  color: var(--col-p);
 }
 
 .about-dl li {
