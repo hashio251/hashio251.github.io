@@ -62,7 +62,7 @@ p.back-to-top a {
 
 p.back-to-top:hover {
   background-color: var(--col-link-bg);
-  opacity: .7;
+  opacity: 1;
 }
 
 p.back-to-top:hover a {
