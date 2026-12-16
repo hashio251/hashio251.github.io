@@ -219,6 +219,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: var(--fontfam-en);
+  background-color: var(--col-main-bg);
   font-weight: 200;
 }
 
